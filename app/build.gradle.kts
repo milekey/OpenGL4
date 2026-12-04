@@ -16,7 +16,7 @@ android {
         minSdk = 30
         targetSdk = 37
         versionCode = 1
-        versionName = "20261130"
+        versionName = "20261204"
     }
 
     buildTypes {
@@ -34,5 +34,5 @@ android {
 }
 
 dependencies {
-    implementation("com.google.android.material:material:1.14.0")
+    implementation("androidx.appcompat:appcompat:1.8.0")
 }
